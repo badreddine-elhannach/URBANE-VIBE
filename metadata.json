@@ -1,0 +1,6 @@
+{
+  "name": "URBAN VIBE",
+  "description": "Modern dark luxury streetwear e-commerce storefront featuring oversized silhouettes, technical outerwear, sneakers, and accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

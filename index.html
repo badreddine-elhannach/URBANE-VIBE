@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>URBAN VIBE — Architectural Streetwear &amp; Luxury Urban Fashion</title>
+    <meta
+      name="description"
+      content="Modern dark luxury streetwear e-commerce storefront featuring oversized silhouettes, technical outerwear, sneakers, and accessories."
+    />
+    <meta property="og:title" content="URBAN VIBE — Architectural Streetwear" />
+    <meta
+      property="og:description"
+      content="Streetwear is not just fashion. It's an attitude. Explore seasonal drops, heavyweight fleece, and technical utility wear."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/css/style.css" />
+    <link rel="stylesheet" href="/src/css/animations.css" />
+  </head>
+  <body>
+    <!-- Ambient Kinetic Background -->
+    <div id="ambient-bg" class="ambient-bg" aria-hidden="true">
+      <div class="ambient-orb ambient-orb-slate"></div>
+      <div class="ambient-orb ambient-orb-acid"></div>
+      <div class="ambient-beam"></div>
+      <canvas id="ambient-canvas" class="ambient-canvas"></canvas>
+    </div>
+
+    <!-- Loading Screen Curtain -->
+    <div id="loading-curtain" class="loading-curtain" aria-hidden="true">
+      <div class="loading-lockup">
+        <span class="loading-wordmark">URBAN VIBE</span>
+        <div class="loading-track">
+          <div id="loading-fill" class="loading-fill"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Desktop Custom Cursor -->
+    <div id="custom-cursor" class="custom-cursor-layer" aria-hidden="true">
+      <div id="cursor-ring" class="custom-cursor-ring"></div>
+      <div id="cursor-dot" class="custom-cursor-dot"></div>
+    </div>
+
+    <!-- Application Shell -->
+    <div class="app-shell">
+      <header id="site-header" class="site-header"></header>
+      <div id="mobile-menu-panel" class="mobile-menu-panel" hidden></div>
+
+      <main id="app-main" class="main-content"></main>
+
+      <footer id="site-footer" class="site-footer"></footer>
+    </div>
+
+    <!-- Slide-Over Cart & Wishlist Drawer -->
+    <div id="cart-drawer" class="drawer-root" hidden></div>
+
+    <!-- Product Quick View Modal -->
+    <div id="quick-view-modal" class="overlay-root" hidden></div>
+
+    <!-- Member Authentication & Orders Modal -->
+    <div id="auth-modal" class="overlay-root" hidden></div>
+
+    <!-- Toast Notification Banner -->
+    <div id="toast-container" class="toast-banner" role="status" aria-live="polite" hidden></div>
+
+    <script type="module" src="/src/js/dom.js"></script>
+  </body>
+</html>
